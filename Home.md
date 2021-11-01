@@ -9,6 +9,7 @@ Welcome to the experiment-scan-robot wiki!
 ```
 export ROS_MASTER_URI = xx.xxx.xx.xxx
 export ROS_IP = find from the command `ifconfig`
+```
 
 6. laptop configuration change (2) cd/etc > sudo vim hosts : update ip address for `CPR-J100-0383`
 

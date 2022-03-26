@@ -1,6 +1,5 @@
-Welcome to the experiment-scan-robot wiki!
-
-### For network setting
+### Connect JACKAL to Network 
+Every machines need to connect in the same network. This step shows that how jackal connect to wireless IP address. 
 1. Jackal ethernet 192.168.131.1 - `ssh administrator@192.168.131.1` password:`clearpath`
 2. `wicd-curses` command to connect wireless
 3. get wireless IP address : xx.xxx.xx.xxx

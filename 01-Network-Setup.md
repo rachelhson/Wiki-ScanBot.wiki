@@ -12,7 +12,10 @@ export ROS_MASTER_URI = xx.xxx.xx.xxx
 export ROS_IP = find from the command `ifconfig`
 ```
 
-6. laptop configuration change (2) cd/etc > sudo vim hosts : update ip address for `CPR-J100-0383`
+6. laptop configuration change `/etc/hosts`
+* using the `cd/etc` > `sudo vim hosts` file 
+* update ip address for `CPR-J100-0383`   
+
 7. `source remote-jackal.sh` 
 8. check communication using `rostopic echo /tf`
-
+9. If the 'tf' data comming in probably it is an issue of `/etc/hosts`file 

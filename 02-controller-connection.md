@@ -5,9 +5,10 @@
 - `scan off`
 - `pair <MAC ADDRESS>`
 - `trust <MAC ADDRESS>`
-- `connect <MAC ADDRESS> 
-*<MAC ADDRESS> is shown as `Controller D8:61:62:B3:4D:2A`
-*When the controller is registered, then start it from `connect <MAC Address>`
+- `connect <MAC ADDRESS
+ 
+* <MAC ADDRESS> is shown as `Controller D8:61:62:B3:4D:2A`
+* When the controller is registered, then start it from `connect <MAC Address>`
 
 
 

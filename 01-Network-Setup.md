@@ -1,6 +1,7 @@
 ### Connect JACKAL to Network 
 Every machines need to connect in the same network. This step shows that how jackal connect to wireless IP address. 
-1. Jackal ethernet 192.168.131.1 - `ssh administrator@192.168.131.1` password:`clearpath`
+1. Jackal ethernet 192.168.131.1
+- `ssh administrator@192.168.131.1` password:`clearpath`
 2. `wicd-curses` command to connect wireless
 3. get wireless IP address : xx.xxx.xx.xxx
 4. <<Before remove ethernet cable>> open another terminal `ssh administrator@xx.xxx.xx.xxx - to check the wireless connection is established. 

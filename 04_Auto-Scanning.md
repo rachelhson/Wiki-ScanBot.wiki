@@ -15,7 +15,7 @@
    
    - create `.bat` file and use command `SET`
    - e.g., SET ROS_MASTER_URI= xxx.xxx.xxx
-           SET ROS_IP = xxx.xx.xxx.xxx
+   - e.g., SET ROS_IP = xxx.xx.xxx.xxx
 3. Check `rostopic echo /tf`, but the data is not coming in 
    * tip. if the `rostopic` throw the error, close the window and redo from `SET` 
       procedure. 

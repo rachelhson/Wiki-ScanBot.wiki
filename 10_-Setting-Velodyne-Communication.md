@@ -1,7 +1,8 @@
 ## Laptop Communication 
 * Setup the `Ethernet Network` as following : 
+![Screenshot from 2022-05-06 12-25-06](https://user-images.githubusercontent.com/52179017/167174326-3e7fa05e-4bbe-4f30-bac0-ff4defd7795e.png)
 
-![](file:///home/carl/Pictures/Screenshot%20from%202022-05-06%2012-25-06.png)
+
 
 
 ## For communication with Jackal 

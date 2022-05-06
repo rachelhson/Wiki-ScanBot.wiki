@@ -2,8 +2,8 @@
 * Setup the `Ethernet Network` as following : 
 ![Screenshot from 2022-05-06 12-25-06](https://user-images.githubusercontent.com/52179017/167174326-3e7fa05e-4bbe-4f30-bac0-ff4defd7795e.png)
 
-
-
+* Then open web browser, then connect to `192.168.131.1`
+![Screenshot from 2022-05-06 12-32-31](https://user-images.githubusercontent.com/52179017/167174526-ab441f7a-6f06-4884-83d6-c5937b627ac8.png)
 
 ## For communication with Jackal 
 * Network Sensor>IP Address: 192.168.1.201 --> 192.168.131.1

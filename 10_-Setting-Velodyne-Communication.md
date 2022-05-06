@@ -1,6 +1,7 @@
 ## Laptop Communication 
 * Setup the `Ethernet Network` as following : 
 
+/home/carl/Pictures/Screenshot from 2022-05-06 12-25-06.png
 
 ## For communication with Jackal 
 * Network Sensor>IP Address: 192.168.1.201 --> 192.168.131.1

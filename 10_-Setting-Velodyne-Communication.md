@@ -1,5 +1,6 @@
 ## Laptop Communication 
 * Setup the `Ethernet Network` as following : 
+
 ![](file:///home/carl/Pictures/Screenshot%20from%202022-05-06%2012-25-06.png)
 
 

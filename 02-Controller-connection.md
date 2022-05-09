@@ -13,5 +13,7 @@
 - Example : 
 ![image](https://user-images.githubusercontent.com/52179017/167446066-7d804962-d650-4dce-96e7-982e5e7bf626.png)
 
+- In case, the bluetooth fails to connect wireless controller, then `remove <MAC Address>` and try again
+
 ## reference
 https://www.clearpathrobotics.com/assets/guides/melodic/jackal/startup.html

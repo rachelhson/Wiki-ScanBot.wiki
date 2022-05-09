@@ -10,4 +10,6 @@
 * Network Sensor>Network Mask: 255.255.255.0
 * Network Sensor>Gateway: 192.168.131.1 (unless you have specific internet gateway such as the Clearpath Base Station that is connected to internet)
 * Network Sensor>MAC: Don't Change. Leave as is
-* Host Destination>IP Address: 255.255.255.255 (Full network broadcast of Velodyne data) --> 192.168.131.1
+* Host Destination>IP Address: 255.255.255.255 (Full network broadcast 
+[veoldyne_connection_issue_with_jackal.pdf](https://github.com/rachelhson/Wiki-ScanBot/files/8652986/veoldyne_connection_issue_with_jackal.pdf)
+of Velodyne data) --> 192.168.131.1

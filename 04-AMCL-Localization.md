@@ -19,6 +19,8 @@
 
 6.on Laptop run `rosrun navigation_module nav_test.py`
 
+7. `rostopic echo /amcl_pose` - will let you know where the robot locates in the map
+
 7. jetson nano : 
 - one terminal `rosrun actuator_module movebase_sub`- before moving make it running
   * testing :`rostopic pub /actuator_height std_msgs/Int32 10`

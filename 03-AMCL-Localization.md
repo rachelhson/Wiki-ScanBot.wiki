@@ -1,11 +1,12 @@
 ## After network is connected
-1. On Real Robot terminal:
-- `roslaunch jackal_navigation amcl_demo.launch map_file:=/home/administrator/mymap.yaml`
+1. On Real Robot terminal: `roslaunch jackal_navigation amcl_demo.launch map_file:=/home/administrator/mymap.yaml`
 -  ACML is successfully lunched then the terminal gives you `odom received`
 ![image](https://user-images.githubusercontent.com/52179017/167687024-d6a3154f-d64e-4a24-92f0-891ca67782c1.png)
 
-2. On Laptop terminal: 
-`roslaunch jackal_viz view_robot.launch config:=localization`
+2. On Laptop terminal: `roslaunch jackal_viz view_robot.launch config:=localization`
+- Successfully lunched :
+![image](https://user-images.githubusercontent.com/52179017/167687350-c9f1bbc0-3209-4623-ab43-c77536910202.png)
+
 
 3. use `pose estimate` tell robot where you are
  

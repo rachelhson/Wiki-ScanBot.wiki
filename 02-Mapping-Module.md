@@ -10,5 +10,8 @@ Follow instruction :[devl-mapping-module](https://github.com/rachelhson/devel-ma
 `rosrun map_server map_saver -f mymap_xxxx` on another terminal window on laptop
 5. Check the map file is created `mymap_xxxx.yaml` and `mymap_xxxx.pgm`
 6. copy the map to the robot for further step using the command 
-`$ scp cfl_110121_R4.pgm administrator@10.152.16.137`
+`$ scp cfl_110121_R4.pgm administrator@10.152.16.137:`
+- Example : 
+![image](https://user-images.githubusercontent.com/52179017/167685931-2603feb5-befc-4642-90ad-aa013bdeda4b.png)
+
 

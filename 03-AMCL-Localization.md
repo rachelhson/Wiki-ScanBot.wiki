@@ -9,7 +9,7 @@
 
 3. on the Rviz,use `2D pose estimate` to let robot know where it is 
 <p align="center">
-<img src="https://user-images.githubusercontent.com/52179017/167688749-80135d43-d6a4-403d-8a4b-0be0e5f2c53c.png" width="500" height="500">
+<img src="https://user-images.githubusercontent.com/52179017/167688749-80135d43-d6a4-403d-8a4b-0be0e5f2c53c.png" width="650" height="500">
 </p>
 
  

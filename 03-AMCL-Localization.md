@@ -9,7 +9,7 @@
 
 3. on the Rviz,use `2D pose estimate` to let robot know where it is 
 <div style="width: 60%; height: 60%">
-![image](https://user-images.githubusercontent.com/52179017/167687784-de23c31a-c37b-4d2b-8c54-ade9fc80b44b.png)
+   ![image](https://user-images.githubusercontent.com/52179017/167687784-de23c31a-c37b-4d2b-8c54-ade9fc80b44b.png)
 </div>
  
 4. carl@carl:~/catkin_ws/src/navigation_module-> nav_test.py

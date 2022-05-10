@@ -14,4 +14,5 @@ Follow instruction :[devl-mapping-module](https://github.com/rachelhson/devel-ma
 - Example : 
 ![image](https://user-images.githubusercontent.com/52179017/167685931-2603feb5-befc-4642-90ad-aa013bdeda4b.png)
 
+7. Ready to move to the [AMCL Localization](https://github.com/rachelhson/Wiki-ScanBot/wiki/03-AMCL-Localization)
 

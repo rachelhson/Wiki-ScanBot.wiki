@@ -5,6 +5,7 @@ Follow instruction :[devl-mapping-module](https://github.com/rachelhson/devel-ma
 
 3. on Laptop terminal: 
 `roslaunch jackal_viz view_robot.launch config:=gmapping`
+*make sure your terminal sourced e.g., `source remote-jackal.sh`
 
 4. After finishing mapping, save the map using 
 `rosrun map_server map_saver -f mymap_xxxx` on another terminal window on laptop

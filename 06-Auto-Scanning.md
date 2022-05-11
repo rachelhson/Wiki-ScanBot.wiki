@@ -20,3 +20,9 @@
    * tip. if the `rostopic` throw the error, close the window and redo from `SET` 
       procedure. 
 5. Check `rostopic echo /tf` is running!
+6. `rosrun scanning_module extended_subscriber`
+
+## Tips for error made in Window System 
+* window 11 after `catkin_make`
+* source `/devel/setup.bat` using this command `set ChocolateyInstall=c:\opt\chocolatey&& c:\catkin_ws\devel\setup.bat`
+* when ROS Command window seems not working properly, source it again e.g., visual studio enterprise case - `C:\Windows\System32\cmd.exe /k "C:\Program Files (x86)\Microsoft Visual Studio\2019\Professional\Common7\Tools\VsDevCmd.bat" -arch=amd64 -host_arch=amd64&& set ChocolateyInstall=c:\opt\chocolatey&& c:\opt\ros\melodic\x64\setup.bat`
